@@ -49,8 +49,8 @@ async def handle_list_tools() -> list[Tool]:
                     },
                     "model_version": {
                         "type": "string",
-                        "description": "AI model version to use. V5 offers superior musical expression and faster generation.",
-                        "enum": ["v3.5", "v4", "v4.5", "v4.5plus", "v5"],
+                        "description": "AI model version to use. V5.5 is the latest model with the best musical quality; V5 offers superior musical expression and faster generation.",
+                        "enum": ["v3.5", "v4", "v4.5", "v4.5plus", "v5", "v5.5"],
                         "default": "v3.5"
                     },
                     "custom_mode": {
@@ -206,7 +206,8 @@ async def handle_call_tool(name: str, arguments: dict | None) -> list[TextConten
                 "v4": "V4",
                 "v4.5": "V4_5",
                 "v4.5plus": "V4_5PLUS",
-                "v5": "V5"
+                "v5": "V5",
+                "v5.5": "V5_5"
             }
             api_model_version = model_version_map.get(model_version, "V3_5")
 

@@ -19,7 +19,7 @@ A Model Context Protocol (MCP) server that provides AI music generation capabili
 - **Track Status Monitoring**: Check generation progress and retrieve completed track information using task IDs
 - **Track Information**: Retrieve detailed information about generated tracks including status, URLs, and metadata using track IDs
 - **Credit Management**: Check API credit balance and usage statistics
-- **Multiple Model Versions**: Support for Suno v3.5, v4, v4.5, v4.5plus, and v5 models (v5 recommended for superior quality and speed)
+- **Multiple Model Versions**: Support for Suno v3.5, v4, v4.5, v4.5plus, v5, and v5.5 models (v5.5 recommended for the best quality)
 - **Custom Mode**: Fine-tune generation with exact lyrics, specific genre tags, and advanced controls
 - **Advanced Controls**: Style weighting, weirdness constraint, vocal gender selection, and more
 
@@ -303,8 +303,8 @@ Generate AI music from a text prompt with extensive customization options.
   - **Custom Mode instrumental**: Not required if `make_instrumental=true`
 - `make_instrumental` (optional, default: false): Generate instrumental only without vocals
 - `model_version` (optional, default: "v3.5"): AI model version
-  - Options: "v3.5", "v4", "v4.5", "v4.5plus", "v5"
-  - **Recommendation**: Use "v5" for superior musical expression and faster generation
+  - Options: "v3.5", "v4", "v4.5", "v4.5plus", "v5", "v5.5"
+  - **Recommendation**: Use "v5.5" for the best musical quality, or "v5" for superior musical expression and faster generation
 - `wait_audio` (optional, default: true): Wait for generation to complete before returning
 
 **Custom Mode Parameters:**
@@ -690,7 +690,8 @@ The server automatically converts user-friendly version names to API format:
 - `v4` → `V4` (chirp-v4)
 - `v4.5` → `V4_5` (chirp-v4-5)
 - `v4.5plus` → `V4_5PLUS` (chirp-v4-5-plus)
-- `v5` → `V5` (chirp-crow) - **Recommended**
+- `v5` → `V5` (chirp-crow)
+- `v5.5` → `V5_5` - **Recommended**
 
 ### Credit Costs
 - Standard generation: ~6 credits per request

@@ -67,7 +67,7 @@ class SunoClient:
                    In Non-custom Mode, used as core idea for auto-generated lyrics (max 500 chars).
                    Not required if custom_mode=True and make_instrumental=True.
             make_instrumental: If True, generate instrumental only (no vocals)
-            model_version: AI model version (V3_5, V4, V4_5, V4_5PLUS, or V5). Defaults to V3_5.
+            model_version: AI model version (V3_5, V4, V4_5, V4_5PLUS, V5, or V5_5). Defaults to V3_5.
             wait_audio: If True, wait for audio generation to complete
             custom_mode: If True, use custom mode (requires style and title; prompt required if not instrumental)
             style: Music style/genre (required in Custom Mode). Max 200-1000 chars depending on model.
